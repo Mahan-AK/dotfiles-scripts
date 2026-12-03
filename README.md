@@ -5,28 +5,38 @@ Anthropic-compatible endpoint. Each one installs `@anthropic-ai/claude-code`, as
 your DeepSeek API key, lets you pick a model per tier, and writes the result to a
 wrapper profile, a project, or your global Claude Code settings.
 
-| File        | Platform                                  |
-| ----------- | ----------------------------------------- |
-| `claude.sh` | Linux, macOS, WSL, containers (bash)      |
-| `claude.ps1`| Windows (Windows PowerShell 5.1 or later) |
+| File                     | Platform                                              |
+| ------------------------ | ----------------------------------------------------- |
+| `public/claude.sh`       | Linux, macOS, WSL, containers (bash 3.2+)             |
+| `public/claude.ps1`      | Windows PowerShell 5.1+, or PowerShell 7 on any OS    |
+
+`public/` is the folder Cloudflare serves. [`worker.js`](worker.js) adds one
+cross-platform URL that redirects to the right script, and [`wrangler.jsonc`](wrangler.jsonc)
+wires it up for a Workers project.
 
 ## Run
 
-**Linux / macOS / containers**
+One URL for every OS — the Worker sends PowerShell clients to `claude.ps1` and everything
+else to `claude.sh`:
+
+**Linux / macOS / WSL / containers**
 
 ```bash
-bash <(curl -fsSL https://get.mahanak.dev/claude.sh)
+bash <(curl -fsSL https://get.mahanak.dev/claude)
 ```
-
-Process substitution keeps stdin attached to your terminal so the prompts work. Plain
-`curl … | bash` also works here: the script reattaches stdin to `/dev/tty` when it is
-piped.
 
 **Windows**
 
 ```powershell
-irm https://get.mahanak.dev/claude.ps1 | iex
+irm https://get.mahanak.dev/claude | iex
 ```
+
+The explicit paths also work: `https://get.mahanak.dev/claude.sh` and
+`https://get.mahanak.dev/claude.ps1`.
+
+Process substitution keeps stdin attached to your terminal so the prompts work. Plain
+`curl … | bash` also works here: the script reattaches stdin to `/dev/tty` when it is
+piped.
 
 ## Menu
 
@@ -95,22 +105,47 @@ disabled. For the wrapper setup, confirm `claude-ds --version` works in a new sh
 Re-run the script and choose option 3 (configure only); it overwrites the key everywhere
 it manages.
 
-## Hosting on Cloudflare Pages
+## Hosting
 
-1. Push this repository (with `claude.sh` and `claude.ps1` at the root).
-2. Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to
-   Git** → pick the repo.
-3. Leave the **Build command** empty and set the **Build output directory** to `/`, then
-   deploy.
-4. Open the project → **Custom domains** → add `get.mahanak.dev`. Cloudflare creates the
-   DNS record and TLS certificate automatically.
+The scripts are static files: nothing is compiled, built, or bundled. Cloudflare only has
+to copy the `public/` folder onto its CDN and serve each file at its path. Either product
+works.
+
+### Pages (recommended)
+
+1. **Workers & Pages** → **Create** → **Pages** → **Connect to Git** → pick the repo.
+2. Framework preset: **None**. Build command: leave blank. Build output directory:
+   `public`.
+3. Deploy, then **Custom domains** → add `get.mahanak.dev`.
 
 Pushes to the production branch redeploy within seconds.
 
-### Optional: one URL for both OSes
+### Workers (what the existing project is)
 
-Add a Pages Function at `functions/claude.js` so `get.mahanak.dev/claude` picks the script
-from the user agent:
+This repo includes [`wrangler.jsonc`](wrangler.jsonc) and [`worker.js`](worker.js). If you
+connected the repo as a **Worker** — the setup whose build log shows `npx wrangler deploy`
+— that config is what was missing:
+
+- Make the `name` in `wrangler.jsonc` match the Worker name in the dashboard.
+- Build command: blank (or `exit 0`). Deploy command stays `npx wrangler deploy`.
+- Add the custom domain under the Worker's **Settings → Domains & Routes**.
+
+You can verify the config without deploying:
+
+```bash
+npx wrangler deploy --dry-run
+```
+
+A Worker project is not a Pages project. The error `Could not detect a directory
+containing static files` came from Wrangler auto-detecting a site and finding no
+`wrangler.jsonc` to say where the files live — the error is unrelated to how many files
+the folder has.
+
+### Pages: one URL for both OSes
+
+The Worker route comes from [`worker.js`](worker.js). A Pages project has no Worker, so add
+a Pages Function at `functions/claude.js` instead, to get the same
+`get.mahanak.dev/claude` behavior:
 
 ```js
 export function onRequestGet(context) {

@@ -1,0 +1,14 @@
+// Cloudflare Workers configuration.
+//
+// The Worker serves public/ as static assets and redirects /claude to the
+// right script for the caller's OS. Set "name" to the Worker name shown in
+// the Cloudflare dashboard.
+{
+  "name": "dotfiles-scripts",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+}
