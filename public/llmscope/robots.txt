@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://get.mahanak.dev/llmscope/sitemap.xml

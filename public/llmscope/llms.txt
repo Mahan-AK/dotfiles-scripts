@@ -1,0 +1,17 @@
+# LLMScope — living model landscape
+
+> A provenance-preserving knowledge base of the current LLM landscape: model identity, deployments, instruments, observations and scoped capability claims, published as a readable landscape and a machine-readable release.
+
+Release 2026-W49 as of 2026-12-06. 101 models, 51 instruments, 179 observations, 129 capability claims.
+
+## Machine-readable
+- https://get.mahanak.dev/llmscope/data/model_landscape.json — the full release (schema v1)
+- https://get.mahanak.dev/llmscope/data/index.json — flat model index for search
+
+## Human-readable
+- https://get.mahanak.dev/llmscope/ — the landscape
+- https://get.mahanak.dev/llmscope/search.html — filter models by name, developer or evidence
+
+## How to read the data
+Observations are comparable only within one instrument_id. No score in the release is
+aggregated across instruments. `coverage` and `open_questions` state what is missing.

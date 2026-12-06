@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gemini-4-hydrogen — LLMScope — living model landscape</title>
+<meta name="description" content="A provenance-preserving knowledge base of the current LLM landscape: model identity, deployments, instruments, observations and scoped capability claims, published as a readable landscape and a machine-readable release.">
+<link rel="canonical" href="https://get.mahanak.dev/llmscope/models/gemini-4-hydrogen.html">
+<meta property="og:title" content="gemini-4-hydrogen">
+<meta property="og:description" content="A provenance-preserving knowledge base of the current LLM landscape: model identity, deployments, instruments, observations and scoped capability claims, published as a readable landscape and a machine-readable release.">
+<meta property="og:type" content="website">
+<meta name="generator" content="llmscope">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><nav>
+<a href="../index.html">Landscape</a>
+<a href="../search.html">Search</a>
+<a href="../instruments/index.html">Instruments</a>
+<a href="../data/model_landscape.json">JSON</a>
+</nav></header>
+<main><h1>Gemini 4 Hydrogen</h1>
+<p><code>gemini-4-hydrogen</code> · developer <strong>google</strong> · family gemini · identity <strong>provider_claimed</strong></p>
+<h2>Release identity</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>announcement</td><td>2026-11-12</td></tr><tr><td>first API</td><td>2026-11-12</td></tr><tr><td>weights published</td><td></td></tr><tr><td>first seen</td><td>2026-11-12</td></tr><tr><td>licence</td><td>proprietary</td></tr><tr><td>open weights</td><td>False</td></tr></tbody></table>
+<h2>Deployments</h2>
+<table><thead><tr><th>provider</th><th>model id</th><th>context</th><th>modalities in</th><th>pricing</th></tr></thead><tbody><tr><td>google-vertex</td><td>gemini-4-hydrogen</td><td>1048576</td><td>text, image, video, audio, pdf</td><td>{&quot;cache_read&quot;: 0.075, &quot;input&quot;: 1.5, &quot;input_audio&quot;: 1.5, &quot;output&quot;: 7.5}</td></tr><tr><td>google</td><td>gemini-4-hydrogen</td><td>1048576</td><td>text, image, video, audio, pdf</td><td>{&quot;cache_read&quot;: 0.075, &quot;input&quot;: 1.5, &quot;input_audio&quot;: 1.5, &quot;output&quot;: 7.5}</td></tr><tr><td>openrouter</td><td>google/gemini-4-hydrogen</td><td>1048576</td><td>text, image, video, audio, pdf</td><td>{&quot;cache_read&quot;: 0.075, &quot;cache_write&quot;: 0.083333, &quot;input&quot;: 1.5, &quot;input_audio&quot;: 1.5, &quot;output&quot;: 7.5, &quot;reasoning&quot;: 7.5}</td></tr></tbody></table>
+<h2>Capability claims</h2>
+<table><thead><tr><th>construct</th><th>direction</th><th>confidence</th><th>limitations</th></tr></thead><tbody><tr><td>reasoning_closed</td><td>weak</td><td>low</td><td>all evidence comes from one evaluator (livebench); single instrument; construct coverage is not verified</td></tr><tr><td>reasoning_novel_adaptation</td><td>weak</td><td>low</td><td>arc-agi/2/owner is &#x27;saturated&#x27;, so it cannot carry a capability claim; all evidence comes from one evaluator (arc-prize-foundation); single instrument; construct coverage is not verified</td></tr><tr><td>research_hard_retrieval</td><td>adequate</td><td>low</td><td>browsecomp/v1/openai is &#x27;integrity_compromised&#x27;, so it cannot carry a capability claim; all evidence comes from one evaluator (kaggle); single instrument; construct coverage is not verified</td></tr><tr><td>software_algorithmic</td><td>adequate</td><td>low</td><td>all evidence comes from one evaluator (livebench); single instrument; construct coverage is not verified</td></tr></tbody></table>
+<h3>Reasoning</h3>
+<ul>
+<li>- <strong>reasoning_closed</strong> — Measurements place gemini-4-hydrogen as weak on reasoning_closed: livebench-reasoning/2026-11-06/audit measured 88.6 (mean task score 0-100), percentile 0.35 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.</li>
+<li>- <strong>reasoning_novel_adaptation</strong> — Measurements place gemini-4-hydrogen as weak on reasoning_novel_adaptation: arc-agi/2/owner measured 92.5 (accuracy percent 0-100), percentile 0.27 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.</li>
+<li>- <strong>research_hard_retrieval</strong> — Measurements place gemini-4-hydrogen as adequate on research_hard_retrieval: browsecomp/v1/openai measured 83.6 (accuracy percent 0-100), percentile 0.50 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.</li>
+<li>- <strong>software_algorithmic</strong> — Measurements place gemini-4-hydrogen as adequate on software_algorithmic: livebench-coding/2026-11-06/audit measured 78.5 (mean task score 0-100), percentile 0.50 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.</li>
+</ul>
+<p>Claim ids: <code>gemini-4-hydrogen-reasoning-closed</code>, <code>gemini-4-hydrogen-reasoning-novel-adaptation</code>, <code>gemini-4-hydrogen-research-hard-retrieval</code>, <code>gemini-4-hydrogen-software-algorithmic</code></p></main>
+<footer>Generated from <code>dist/model_landscape.json</code>. Every claim traces to an observation; every observation to an instrument.</footer>
+</body></html>
