@@ -4,6 +4,43 @@ As of 2026-12-06: **98 live models** from 14 developers, plus 1 deprecated or re
 
 Specs come from provider catalogues (context, price, modalities). Evidence comes only from instruments recorded in `dist/model_landscape.json`; a blank evidence cell means no measurement exists for that model, not that the model is weak.
 
+## Task leaders — with evidence
+
+Top three measured models per construct. Percentile is within each instrument; the instrument and its status are shown because a discriminating instrument and an `unknown` one are not equivalent evidence.
+
+| construct | leader | percentile | evidence |
+|---|---|---|---|
+| `agentic_computer_use` | **Claude Opus 5** | 0.75 | osworld-2.1/2.1/audit 44.33 (2026-12-01, discriminating) |
+| `agentic_stateful_workflow` | **Qwen3.8 Max** | 0.91 | tau-bench/tau3-banking.v1.0.1/sierra 55.15 (2026-08-03, discriminating) |
+| `context_long_utilization` | **Gemini 3.5 Flash Lite** | 0.50 | gdm-mrcr/v2/audit 72.2 (2026-07-21, unknown) _(instrument not confirmed discriminating)_ |
+| `expression_writing` | **DeepSeek V4.1 Flash** | 0.93 | tonebench/2026-12/audit 80.8 (2026-12-04, unknown) _(instrument not confirmed discriminating)_ |
+| `perception_visual_documents` | **Qwen3.8 Max** | 0.83 | charxiv/v1/princeton 93.5 (2026-12-03, unknown) _(instrument not confirmed discriminating)_ |
+| `reasoning_closed` | **Gemini 4 Argon** | 0.98 | livebench-reasoning/2026-11-06/audit 95.1 (2026-11-06, discriminating) |
+| `reasoning_novel_adaptation` | **GPT-6.2 Astra** | 0.95 | arc-agi/2/owner 95.8 (2026-11-17, saturated) _(instrument not confirmed discriminating)_ |
+| `research_hard_retrieval` | **Gemini 4 Carbon** | 0.94 | browsecomp/v1/openai 87 (2026-11-30, integrity_compromised) _(instrument not confirmed discriminating)_ |
+| `research_synthesis` | **Amazon Ergo** | 0.50 | finance-agent/v2.1/audit 61.72 (2026-12-02, discriminating) |
+| `software_algorithmic` | **GPT-6.2 Astra** | 0.98 | livebench-coding/2026-11-06/audit 91.9 (2026-11-06, discriminating) |
+| `software_repo_repair` | **Claude Fable 5.2** | 0.94 | frontiercode/2.0/cognition 50.2 (2026-12-05, discriminating) |
+| `software_terminal_ops` | **Claude Fable 5.2** | 0.89 | terminal-bench/4.1/aa 65.8 (2026-12-05, discriminating) |
+
+## Choosing by criteria
+
+| question | model | basis |
+|---|---|---|
+| Measures best overall (composite v1, equal weights) | **Gemini 4 Argon** | composite v1: mean percentile 0.88 over 2 constructs with discriminating instruments (equal weights; not a universal ranking) |
+| Capability per dollar (non-dominated pairs) | **Gemini 4 Argon** | non-dominated: percentile 0.88 at $20.00/Mtok output |
+| Published weights (licence not evaluated) | **DeepSeek V4.1 Flash 1017** | published weights, mean percentile 0.52 (licence terms not evaluated) |
+| Best small / fast variant (name proxy) | **Gemini 3.7 Flash** | small/fast variant, mean percentile 0.75 |
+| Cheapest priced endpoint | **Qwen3.7 Flash** | $0.13/Mtok output (no capability evidence — price alone) |
+| Largest advertised context | **GPT-5.6 Luna** | 1050k context (no capability evidence) |
+| Experimental / preview | **DeepSeek V4 Flash Vision Exp** | preview / restricted access |
+
+_Criteria and their computability are defined in `registry/selection_criteria.yaml`, which also records the phrases that sound like criteria but do not support a verdict ("most intelligent", "best value", "open source"). A criterion with no measured model behind it is omitted rather than filled with a guess._
+
+## Recent changes
+
+**New in the last 14 days (8):** `ergo-1.0`, `glm-5.4`, `gpt-6-astra-healthcare`, `gpt-6.1-sol-healthcare`, `gpt-6.2-astra-healthcare`, `gpt-6.2-sol-healthcare`, `minimax-m4`, `qwen4-35b-a3b`
+
 ## Live models by developer
 
 ### openai — 17 models
@@ -176,43 +213,6 @@ Specs come from provider catalogues (context, price, modalities). Evidence comes
 - **Gemini Robotics Er 2 Preview** (`gemini-robotics-er-2-preview`) — google: No vendor description recovered. Closed weights. Licence recorded as proprietary.
 - **Kimi K2.8 Preview** (`kimi-k2.8-preview`) — moonshot: No vendor description recovered. Closed weights.
 - **Minimax M3.1 Flash Preview** (`minimax-m3.1-flash-preview`) — minimax: No vendor description recovered. Closed weights.
-
-## Recent changes
-
-**New in the last 14 days (8):** `ergo-1.0`, `glm-5.4`, `gpt-6-astra-healthcare`, `gpt-6.1-sol-healthcare`, `gpt-6.2-astra-healthcare`, `gpt-6.2-sol-healthcare`, `minimax-m4`, `qwen4-35b-a3b`
-
-## Task leaders — with evidence
-
-Top three measured models per construct. Percentile is within each instrument; the instrument and its status are shown because a discriminating instrument and an `unknown` one are not equivalent evidence.
-
-| construct | leader | percentile | evidence |
-|---|---|---|---|
-| `agentic_computer_use` | **Claude Opus 5** | 0.75 | osworld-2.1/2.1/audit 44.33 (2026-12-01, discriminating) |
-| `agentic_stateful_workflow` | **Qwen3.8 Max** | 0.91 | tau-bench/tau3-banking.v1.0.1/sierra 55.15 (2026-08-03, discriminating) |
-| `context_long_utilization` | **Gemini 3.5 Flash Lite** | 0.50 | gdm-mrcr/v2/audit 72.2 (2026-07-21, unknown) _(instrument not confirmed discriminating)_ |
-| `expression_writing` | **DeepSeek V4.1 Flash** | 0.93 | tonebench/2026-12/audit 80.8 (2026-12-04, unknown) _(instrument not confirmed discriminating)_ |
-| `perception_visual_documents` | **Qwen3.8 Max** | 0.83 | charxiv/v1/princeton 93.5 (2026-12-03, unknown) _(instrument not confirmed discriminating)_ |
-| `reasoning_closed` | **Gemini 4 Argon** | 0.98 | livebench-reasoning/2026-11-06/audit 95.1 (2026-11-06, discriminating) |
-| `reasoning_novel_adaptation` | **GPT-6.2 Astra** | 0.95 | arc-agi/2/owner 95.8 (2026-11-17, saturated) _(instrument not confirmed discriminating)_ |
-| `research_hard_retrieval` | **Gemini 4 Carbon** | 0.94 | browsecomp/v1/openai 87 (2026-11-30, integrity_compromised) _(instrument not confirmed discriminating)_ |
-| `research_synthesis` | **Amazon Ergo** | 0.50 | finance-agent/v2.1/audit 61.72 (2026-12-02, discriminating) |
-| `software_algorithmic` | **GPT-6.2 Astra** | 0.98 | livebench-coding/2026-11-06/audit 91.9 (2026-11-06, discriminating) |
-| `software_repo_repair` | **Claude Fable 5.2** | 0.94 | frontiercode/2.0/cognition 50.2 (2026-12-05, discriminating) |
-| `software_terminal_ops` | **Claude Fable 5.2** | 0.89 | terminal-bench/4.1/aa 65.8 (2026-12-05, discriminating) |
-
-## Choosing by criteria
-
-| question | model | basis |
-|---|---|---|
-| Measures best overall (composite v1, equal weights) | **Gemini 4 Argon** | composite v1: mean percentile 0.88 over 2 constructs with discriminating instruments (equal weights; not a universal ranking) |
-| Capability per dollar (non-dominated pairs) | **Gemini 4 Argon** | non-dominated: percentile 0.88 at $20.00/Mtok output |
-| Published weights (licence not evaluated) | **DeepSeek V4.1 Flash 1017** | published weights, mean percentile 0.52 (licence terms not evaluated) |
-| Best small / fast variant (name proxy) | **Gemini 3.7 Flash** | small/fast variant, mean percentile 0.75 |
-| Cheapest priced endpoint | **Qwen3.7 Flash** | $0.13/Mtok output (no capability evidence — price alone) |
-| Largest advertised context | **GPT-5.6 Luna** | 1050k context (no capability evidence) |
-| Experimental / preview | **DeepSeek V4 Flash Vision Exp** | preview / restricted access |
-
-_Criteria and their computability are defined in `registry/selection_criteria.yaml`, which also records the phrases that sound like criteria but do not support a verdict ("most intelligent", "best value", "open source"). A criterion with no measured model behind it is omitted rather than filled with a guess._
 
 ## Deprecated and retired
 
