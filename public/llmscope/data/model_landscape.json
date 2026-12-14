@@ -906,6 +906,34 @@
         "deepseek-v4.1-flash-1017-software-algorithmic"
       ]
     },
+    "deepseek-v4.1-flash-1214": {
+      "developer_id": "deepseek",
+      "family": "deepseek-flash",
+      "display_name": "DeepSeek V4.1 Flash 1214",
+      "open_weight": true,
+      "license": null,
+      "identity_status": "unverified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 3 provider entries observed, 3 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": null,
+      "release_identity": {
+        "announcement_date": null,
+        "first_api_date": null,
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-14"
+      },
+      "aliases": [
+        "deepseek-v4.1-flash-1214",
+        "deepseek/deepseek-v4.1-flash-1214"
+      ],
+      "deployments": [],
+      "capability_claims": []
+    },
     "deepseek-v4.1-flash": {
       "developer_id": "deepseek",
       "family": "deepseek-flash",
@@ -1439,6 +1467,36 @@
       ],
       "capability_claims": []
     },
+    "gemini-nano-banana-3": {
+      "developer_id": "google",
+      "family": "nano-banana",
+      "display_name": "Nano Banana 3",
+      "open_weight": false,
+      "license": null,
+      "identity_status": "unverified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 3 provider entries observed, 1 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": null,
+      "release_identity": {
+        "announcement_date": null,
+        "first_api_date": null,
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-08"
+      },
+      "aliases": [
+        "gemini-nano-banana-3",
+        "google/gemini-nano-banana-3"
+      ],
+      "deployments": [
+        "openrouter:google/gemini-nano-banana-3"
+      ],
+      "capability_claims": []
+    },
     "gemini-omni-1.1-flash": {
       "developer_id": "google",
       "family": "gemini-omni-flash",
@@ -1446,12 +1504,12 @@
       "open_weight": false,
       "license": "proprietary",
       "identity_status": "provider_claimed",
-      "status": "current",
-      "retirement_date": null,
+      "status": "retired",
+      "retirement_date": "2026-12-10",
       "knowledge_cutoff": null,
       "summary": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and...",
       "summary_source": "catalogue description (not first-party)",
-      "notes": "selected by scope rule (release >= 2026-06-01); 3 provider entries observed, 1 recorded as deployments; identity unverified until a release dossier",
+      "notes": "Google retired/rerouted gemini-omni-1.1-flash on 2026-12-10 (lifecycle page)",
       "derivative_of": null,
       "predecessor_id": "gemini-omni-flash-preview",
       "release_identity": {
@@ -2007,6 +2065,36 @@
         "gpt-6-astra-software-terminal-ops"
       ]
     },
+    "gpt-6-luna-healthcare": {
+      "developer_id": "openai",
+      "family": "gpt-luna",
+      "display_name": "GPT 6 Luna Healthcare",
+      "open_weight": false,
+      "license": null,
+      "identity_status": "unverified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 2 provider entries observed, 1 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": null,
+      "release_identity": {
+        "announcement_date": null,
+        "first_api_date": null,
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-11"
+      },
+      "aliases": [
+        "gpt-6-luna-healthcare",
+        "openai/gpt-6-luna-healthcare"
+      ],
+      "deployments": [
+        "openai:gpt-6-luna-healthcare"
+      ],
+      "capability_claims": []
+    },
     "gpt-6-luna": {
       "developer_id": "openai",
       "family": "gpt-luna",
@@ -2155,6 +2243,36 @@
         "gpt-6.1-sol-software-repo-repair",
         "gpt-6.1-sol-software-terminal-ops"
       ]
+    },
+    "gpt-6.1-terra-healthcare": {
+      "developer_id": "openai",
+      "family": "gpt-terra",
+      "display_name": "GPT 6.1 Terra Healthcare",
+      "open_weight": false,
+      "license": null,
+      "identity_status": "verified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 2 provider entries observed, 1 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": null,
+      "release_identity": {
+        "announcement_date": "2026-12-11",
+        "first_api_date": "2026-12-11",
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-11"
+      },
+      "aliases": [
+        "gpt-6.1-terra-healthcare",
+        "openai/gpt-6.1-terra-healthcare"
+      ],
+      "deployments": [
+        "openai:gpt-6.1-terra-healthcare"
+      ],
+      "capability_claims": []
     },
     "gpt-6.1-terra": {
       "developer_id": "openai",
@@ -2338,6 +2456,74 @@
         "gpt-6.2-sol-software-algorithmic",
         "gpt-6.2-sol-software-repo-repair",
         "gpt-6.2-sol-software-terminal-ops"
+      ]
+    },
+    "gpt-6.3-astra-healthcare": {
+      "developer_id": "openai",
+      "family": "gpt-astra",
+      "display_name": "GPT 6.3 Astra Healthcare",
+      "open_weight": false,
+      "license": null,
+      "identity_status": "verified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 2 provider entries observed, 1 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": null,
+      "release_identity": {
+        "announcement_date": "2026-12-11",
+        "first_api_date": "2026-12-11",
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-11"
+      },
+      "aliases": [
+        "gpt-6.3-astra-healthcare",
+        "openai/gpt-6.3-astra-healthcare"
+      ],
+      "deployments": [
+        "openai:gpt-6.3-astra-healthcare"
+      ],
+      "capability_claims": []
+    },
+    "gpt-6.3-astra": {
+      "developer_id": "openai",
+      "family": "gpt-astra",
+      "display_name": "GPT-6.3 Astra",
+      "open_weight": false,
+      "license": null,
+      "identity_status": "verified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 27 provider entries observed, 5 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": "gpt-6.2-astra",
+      "release_identity": {
+        "announcement_date": "2026-12-11",
+        "first_api_date": "2026-12-11",
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-11"
+      },
+      "aliases": [
+        "gpt-6.3-astra",
+        "openai/gpt-6.3-astra"
+      ],
+      "deployments": [
+        "amazon-bedrock:global.openai.gpt-6.3-astra",
+        "amazon-bedrock:openai.gpt-6.3-astra",
+        "amazon-bedrock:us.openai.gpt-6.3-astra",
+        "openai:gpt-6.3-astra",
+        "openrouter:openai/gpt-6.3-astra"
+      ],
+      "capability_claims": [
+        "gpt-6.3-astra-knowledge-parametric",
+        "gpt-6.3-astra-software-repo-repair",
+        "gpt-6.3-astra-software-terminal-ops"
       ]
     },
     "gpt-live-1": {
@@ -2953,6 +3139,34 @@
         "mistral-large-4-software-algorithmic"
       ]
     },
+    "mistral-large-latest": {
+      "developer_id": "mistral",
+      "family": "mistral-large",
+      "display_name": "Mistral Large Latest",
+      "open_weight": true,
+      "license": null,
+      "identity_status": "unverified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "\"latest\" alias that resolves to Mistral Large 4 (mistral-large-4-0); not a separate model",
+      "derivative_of": "mistral-large-4",
+      "predecessor_id": null,
+      "release_identity": {
+        "announcement_date": null,
+        "first_api_date": null,
+        "weights_publication_date": null,
+        "first_seen_date": "2026-10-05"
+      },
+      "aliases": [
+        "mistral-large-latest",
+        "mistral/mistral-large-latest"
+      ],
+      "deployments": [],
+      "capability_claims": []
+    },
     "muse-ember-1.0": {
       "developer_id": "meta",
       "family": "muse-ember",
@@ -2983,6 +3197,39 @@
         "openrouter:meta/muse-ember"
       ],
       "capability_claims": []
+    },
+    "muse-ember-1.1": {
+      "developer_id": "meta",
+      "family": "muse-ember",
+      "display_name": "Muse Ember 1.1",
+      "open_weight": false,
+      "license": null,
+      "identity_status": "verified",
+      "status": "current",
+      "retirement_date": null,
+      "knowledge_cutoff": null,
+      "summary": null,
+      "summary_source": null,
+      "notes": "selected by scope rule (release >= 2026-06-01); 15 provider entries observed, 2 recorded as deployments; identity unverified until a release dossier",
+      "derivative_of": null,
+      "predecessor_id": "muse-ember-1.0",
+      "release_identity": {
+        "announcement_date": "2026-12-08",
+        "first_api_date": "2026-12-08",
+        "weights_publication_date": null,
+        "first_seen_date": "2026-12-08"
+      },
+      "aliases": [
+        "meta/muse-ember-1.1",
+        "muse-ember-1.1"
+      ],
+      "deployments": [
+        "meta:muse-ember-1.1",
+        "openrouter:meta/muse-ember-1.1:free"
+      ],
+      "capability_claims": [
+        "muse-ember-1.1-agentic-computer-use"
+      ]
     },
     "muse-glimmer-30b": {
       "developer_id": "meta",
@@ -6457,6 +6704,123 @@
           "output": 5.808
         },
         "availability_status": "listed"
+      },
+      {
+        "deployment_id": "amazon-bedrock:global.openai.gpt-6.3-astra",
+        "model_id": "gpt-6.3-astra",
+        "provider_model_id": "global.openai.gpt-6.3-astra",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "amazon-bedrock:openai.gpt-6.3-astra",
+        "model_id": "gpt-6.3-astra",
+        "provider_model_id": "openai.gpt-6.3-astra",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.44,
+          "cache_write": 11,
+          "context_over_200k": {
+            "cache_read": 0.88,
+            "cache_write": 22,
+            "input": 17.6,
+            "output": 66
+          },
+          "input": 8.8,
+          "output": 44,
+          "tiers": [
+            {
+              "cache_read": 0.88,
+              "cache_write": 22,
+              "input": 17.6,
+              "output": 66,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "amazon-bedrock:us.openai.gpt-6.3-astra",
+        "model_id": "gpt-6.3-astra",
+        "provider_model_id": "us.openai.gpt-6.3-astra",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.44,
+          "cache_write": 11,
+          "context_over_200k": {
+            "cache_read": 0.88,
+            "cache_write": 22,
+            "input": 17.6,
+            "output": 66
+          },
+          "input": 8.8,
+          "output": 44,
+          "tiers": [
+            {
+              "cache_read": 0.88,
+              "cache_write": 22,
+              "input": 17.6,
+              "output": 66,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
       }
     ],
     "anthropic": [
@@ -8527,6 +8891,29 @@
           "output": 20
         },
         "availability_status": "listed"
+      },
+      {
+        "deployment_id": "meta:muse-ember-1.1",
+        "model_id": "muse-ember-1.1",
+        "provider_model_id": "muse-ember-1.1",
+        "context_limit": 1048576,
+        "output_limit": 524288,
+        "modalities_in": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.002,
+          "input": 0.07,
+          "output": 0.35
+        },
+        "availability_status": "listed"
       }
     ],
     "minimax": [
@@ -9487,6 +9874,169 @@
               "cache_write": 5,
               "input": 4,
               "output": 15,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openai:gpt-6-luna-healthcare",
+        "model_id": "gpt-6-luna-healthcare",
+        "provider_model_id": "gpt-6-luna-healthcare",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.01,
+          "cache_write": 0.125,
+          "context_over_200k": {
+            "cache_read": 0.02,
+            "cache_write": 0.25,
+            "input": 0.2,
+            "output": 0.75
+          },
+          "input": 0.1,
+          "output": 0.5,
+          "tiers": [
+            {
+              "cache_read": 0.02,
+              "cache_write": 0.25,
+              "input": 0.2,
+              "output": 0.75,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openai:gpt-6.1-terra-healthcare",
+        "model_id": "gpt-6.1-terra-healthcare",
+        "provider_model_id": "gpt-6.1-terra-healthcare",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.05,
+          "cache_write": 1.25,
+          "context_over_200k": {
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "input": 2,
+            "output": 7.5
+          },
+          "input": 1,
+          "output": 5,
+          "tiers": [
+            {
+              "cache_read": 0.1,
+              "cache_write": 2.5,
+              "input": 2,
+              "output": 7.5,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openai:gpt-6.3-astra",
+        "model_id": "gpt-6.3-astra",
+        "provider_model_id": "gpt-6.3-astra",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "input_audio": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openai:gpt-6.3-astra-healthcare",
+        "model_id": "gpt-6.3-astra-healthcare",
+        "provider_model_id": "gpt-6.3-astra-healthcare",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
               "tier": {
                 "size": 272000,
                 "type": "context"
@@ -11767,6 +12317,89 @@
           "cache_read": 0.003,
           "input": 0.06,
           "output": 0.36
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openrouter:google/gemini-nano-banana-3",
+        "model_id": "gemini-nano-banana-3",
+        "provider_model_id": "google/gemini-nano-banana-3",
+        "context_limit": 131072,
+        "output_limit": 65536,
+        "modalities_in": [
+          "image",
+          "text"
+        ],
+        "modalities_out": [
+          "text",
+          "image"
+        ],
+        "pricing": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openrouter:meta/muse-ember-1.1:free",
+        "model_id": "muse-ember-1.1",
+        "provider_model_id": "meta/muse-ember-1.1:free",
+        "context_limit": 1048576,
+        "output_limit": 524288,
+        "modalities_in": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "input": 0,
+          "output": 0
+        },
+        "availability_status": "listed"
+      },
+      {
+        "deployment_id": "openrouter:openai/gpt-6.3-astra",
+        "model_id": "gpt-6.3-astra",
+        "provider_model_id": "openai/gpt-6.3-astra",
+        "context_limit": 1050000,
+        "output_limit": 128000,
+        "modalities_in": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "modalities_out": [
+          "text"
+        ],
+        "pricing": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
         },
         "availability_status": "listed"
       }
@@ -20175,6 +20808,222 @@
         ]
       },
       "notes": "harvested by unevidenced-models; settings: high; same 10 scripts; caveats: Snapshot date, not execution date."
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "observation_id": "aa-omniscience-v1.1-aa-gpt-6.3-astra-2026-12-14",
+      "instrument_id": "aa-omniscience/v1.1/aa",
+      "benchmark_id": null,
+      "model_id": "gpt-6.3-astra",
+      "settings": {
+        "tools_enabled": null,
+        "effort": null,
+        "retries": null,
+        "tokens": null,
+        "context_tested": null,
+        "reasoning_on": null,
+        "turns": null,
+        "scaffold": null
+      },
+      "score": 33.66,
+      "score_text": null,
+      "metric": "percent (as published)",
+      "sample_size": null,
+      "uncertainty": null,
+      "evidence_tier": "independent_eval",
+      "evaluator": "Artificial Analysis",
+      "measured_at": "2026-12-14",
+      "published_at": null,
+      "source_url": null,
+      "provenance": {
+        "original_measurement": false,
+        "reproduced_by": [],
+        "re_reports": [
+          "deep-research week 2026-12-14"
+        ]
+      },
+      "notes": "harvested by deep-research week 2026-12-14; settings: Persistent; caveats: Observed 14 Dec 2026; observation date is when the evaluator's published page was checked, not a claimed execution date."
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "observation_id": "frontiercode-2.0-aa-gpt-6.3-astra-2026-12-11",
+      "instrument_id": "frontiercode/2.0/aa",
+      "benchmark_id": null,
+      "model_id": "gpt-6.3-astra",
+      "settings": {
+        "tools_enabled": null,
+        "effort": null,
+        "retries": null,
+        "tokens": null,
+        "context_tested": null,
+        "reasoning_on": null,
+        "turns": null,
+        "scaffold": null
+      },
+      "score": 48.4,
+      "score_text": null,
+      "metric": "percent (as published)",
+      "sample_size": null,
+      "uncertainty": null,
+      "evidence_tier": "independent_eval",
+      "evaluator": "Artificial Analysis; reproduced by OpenAI",
+      "measured_at": "2026-12-11",
+      "published_at": null,
+      "source_url": null,
+      "provenance": {
+        "original_measurement": false,
+        "reproduced_by": [],
+        "re_reports": [
+          "deep-research week 2026-12-14"
+        ]
+      },
+      "notes": "harvested by deep-research week 2026-12-14; settings: launch comparison; caveats: Launch-comparison row, retained separately from Artificial Analysis's current Persistent rows."
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "observation_id": "frontiercode-2.0-aa-gpt-6.3-astra-2026-12-14",
+      "instrument_id": "frontiercode/2.0/aa",
+      "benchmark_id": null,
+      "model_id": "gpt-6.3-astra",
+      "settings": {
+        "tools_enabled": null,
+        "effort": null,
+        "retries": null,
+        "tokens": null,
+        "context_tested": null,
+        "reasoning_on": null,
+        "turns": null,
+        "scaffold": null
+      },
+      "score": 48.1,
+      "score_text": null,
+      "metric": "percent (as published)",
+      "sample_size": null,
+      "uncertainty": null,
+      "evidence_tier": "independent_eval",
+      "evaluator": "Artificial Analysis",
+      "measured_at": "2026-12-14",
+      "published_at": null,
+      "source_url": null,
+      "provenance": {
+        "original_measurement": false,
+        "reproduced_by": [],
+        "re_reports": [
+          "deep-research week 2026-12-14"
+        ]
+      },
+      "notes": "harvested by deep-research week 2026-12-14; settings: Persistent; caveats: Observed 14 Dec 2026; observation date is when the evaluator's published page was checked, not a claimed execution date."
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "observation_id": "osworld-2.1-2.1-audit-muse-ember-1.1-2026-12-08",
+      "instrument_id": "osworld-2.1/2.1/audit",
+      "benchmark_id": null,
+      "model_id": "muse-ember-1.1",
+      "settings": {
+        "tools_enabled": null,
+        "effort": null,
+        "retries": null,
+        "tokens": null,
+        "context_tested": null,
+        "reasoning_on": null,
+        "turns": null,
+        "scaffold": null
+      },
+      "score": 39.1,
+      "score_text": null,
+      "metric": "percent (as published)",
+      "sample_size": null,
+      "uncertainty": null,
+      "evidence_tier": "provider_reported",
+      "evaluator": "Meta evaluation suite, self-reported",
+      "measured_at": "2026-12-08",
+      "published_at": null,
+      "source_url": null,
+      "provenance": {
+        "original_measurement": false,
+        "reproduced_by": [],
+        "re_reports": [
+          "deep-research week 2026-12-14"
+        ]
+      },
+      "notes": "harvested by deep-research week 2026-12-14; settings: max; caveats: Binary success."
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "observation_id": "terminal-bench-4.1-aa-gpt-6.3-astra-2026-12-11",
+      "instrument_id": "terminal-bench/4.1/aa",
+      "benchmark_id": null,
+      "model_id": "gpt-6.3-astra",
+      "settings": {
+        "tools_enabled": null,
+        "effort": null,
+        "retries": null,
+        "tokens": null,
+        "context_tested": null,
+        "reasoning_on": null,
+        "turns": null,
+        "scaffold": null
+      },
+      "score": 67.3,
+      "score_text": null,
+      "metric": "percent (as published)",
+      "sample_size": null,
+      "uncertainty": null,
+      "evidence_tier": "independent_eval",
+      "evaluator": "Artificial Analysis; reproduced by OpenAI",
+      "measured_at": "2026-12-11",
+      "published_at": null,
+      "source_url": null,
+      "provenance": {
+        "original_measurement": false,
+        "reproduced_by": [],
+        "re_reports": [
+          "deep-research week 2026-12-14"
+        ]
+      },
+      "notes": "harvested by deep-research week 2026-12-14; settings: launch comparison; caveats: Launch-comparison row, retained separately from Artificial Analysis's current Persistent rows."
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "observation_id": "terminal-bench-4.1-aa-gpt-6.3-astra-2026-12-14",
+      "instrument_id": "terminal-bench/4.1/aa",
+      "benchmark_id": null,
+      "model_id": "gpt-6.3-astra",
+      "settings": {
+        "tools_enabled": null,
+        "effort": null,
+        "retries": null,
+        "tokens": null,
+        "context_tested": null,
+        "reasoning_on": null,
+        "turns": null,
+        "scaffold": null
+      },
+      "score": 79.0,
+      "score_text": null,
+      "metric": "percent (as published)",
+      "sample_size": null,
+      "uncertainty": null,
+      "evidence_tier": "independent_eval",
+      "evaluator": "Artificial Analysis",
+      "measured_at": "2026-12-14",
+      "published_at": null,
+      "source_url": null,
+      "provenance": {
+        "original_measurement": false,
+        "reproduced_by": [],
+        "re_reports": [
+          "deep-research week 2026-12-14"
+        ]
+      },
+      "notes": "harvested by deep-research week 2026-12-14; settings: Persistent; caveats: Observed 14 Dec 2026; observation date is when the evaluator's published page was checked, not a claimed execution date."
     }
   ],
   "capability_claims": [
@@ -20198,7 +21047,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20221,7 +21070,7 @@
         "the direction rests on a single supporting observation"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20242,7 +21091,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20266,7 +21115,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20288,7 +21137,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20310,7 +21159,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20331,7 +21180,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20353,7 +21202,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20363,7 +21212,7 @@
       "capability": "software_terminal_ops",
       "direction": "strong",
       "scope": "general",
-      "reasoning": "Measurements place claude-fable-5.2 as strong on software_terminal_ops: terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.89 among the tracked models with that instrument; terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.89 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place claude-fable-5.2 as strong on software_terminal_ops: terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.81 among the tracked models with that instrument; terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.81 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.1-aa-claude-fable-5.2-2026-12-05",
         "terminal-bench-4.1-aa-claude-fable-5.2-2026-12-06"
@@ -20374,7 +21223,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20395,7 +21244,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20416,7 +21265,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20438,7 +21287,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20448,7 +21297,7 @@
       "capability": "agentic_computer_use",
       "direction": "strong",
       "scope": "general",
-      "reasoning": "Measurements place claude-opus-5 as strong on agentic_computer_use: osworld-2.1/2.1/audit measured 44.33 (binary accuracy percent 0-100), percentile 0.75 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place claude-opus-5 as strong on agentic_computer_use: osworld-2.1/2.1/audit measured 44.33 (binary accuracy percent 0-100), percentile 0.83 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "osworld-2.1-2.1-audit-claude-opus-5-2026-12-01"
       ],
@@ -20459,7 +21308,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20481,7 +21330,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20503,7 +21352,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20524,7 +21373,7 @@
         "the direction rests on a single supporting observation"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20546,7 +21395,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20568,7 +21417,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20589,7 +21438,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20599,7 +21448,7 @@
       "capability": "software_repo_repair",
       "direction": "conflicting",
       "scope": "general",
-      "reasoning": "Evidence conflicts across instruments: frontiercode/2.0/cognition measured 47.3 (percent), percentile 0.83 among the tracked models with that instrument; frontiercode/2.0/cognition measured 47.3 (percent), percentile 0.83 among the tracked models with that instrument; frontiercode/2.0/aa measured 45.5 (percent), percentile 0.25 among the tracked models with that instrument. The conclusion rests on 2 instruments and 2 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Evidence conflicts across instruments: frontiercode/2.0/cognition measured 47.3 (percent), percentile 0.83 among the tracked models with that instrument; frontiercode/2.0/cognition measured 47.3 (percent), percentile 0.83 among the tracked models with that instrument; frontiercode/2.0/aa measured 45.5 (percent), percentile 0.12 among the tracked models with that instrument. The conclusion rests on 2 instruments and 2 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "frontiercode-2.0-cognition-claude-opus-5.5-2026-12-05",
         "frontiercode-2.0-cognition-claude-opus-5.5-2026-12-06"
@@ -20610,7 +21459,7 @@
       "confidence": "high",
       "limitations": [],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20620,7 +21469,7 @@
       "capability": "software_terminal_ops",
       "direction": "strong",
       "scope": "general",
-      "reasoning": "Measurements place claude-opus-5.5 as strong on software_terminal_ops: terminal-bench/4.0/aa measured 66.4 (percent), percentile 0.92 among the tracked models with that instrument; terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.89 among the tracked models with that instrument; terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.89 among the tracked models with that instrument; terminal-bench/4.0/aa measured 65.2 (percent), percentile 0.75 among the tracked models with that instrument. The conclusion rests on 2 instruments and 4 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place claude-opus-5.5 as strong on software_terminal_ops: terminal-bench/4.0/aa measured 66.4 (percent), percentile 0.92 among the tracked models with that instrument; terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.81 among the tracked models with that instrument; terminal-bench/4.1/aa measured 65.8 (percent), percentile 0.81 among the tracked models with that instrument; terminal-bench/4.0/aa measured 65.2 (percent), percentile 0.75 among the tracked models with that instrument. The conclusion rests on 2 instruments and 4 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.0-aa-claude-opus-5.5-2026-09-22",
         "terminal-bench-4.1-aa-claude-opus-5.5-2026-12-05",
@@ -20633,7 +21482,7 @@
         "terminal-bench/4.0/aa is 'deprecated', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20655,7 +21504,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20676,7 +21525,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20697,7 +21546,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20719,7 +21568,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20729,7 +21578,7 @@
       "capability": "software_terminal_ops",
       "direction": "adequate",
       "scope": "general",
-      "reasoning": "Measurements place claude-sonnet-5.5 as adequate on software_terminal_ops: terminal-bench/4.1/aa measured 63.9 (percent), percentile 0.58 among the tracked models with that instrument; terminal-bench/4.1/aa measured 63.9 (percent), percentile 0.58 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place claude-sonnet-5.5 as adequate on software_terminal_ops: terminal-bench/4.1/aa measured 63.9 (percent), percentile 0.52 among the tracked models with that instrument; terminal-bench/4.1/aa measured 63.9 (percent), percentile 0.52 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.1-aa-claude-sonnet-5.5-2026-12-05",
         "terminal-bench-4.1-aa-claude-sonnet-5.5-2026-12-06"
@@ -20740,7 +21589,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20762,7 +21611,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20784,7 +21633,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20806,7 +21655,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20827,7 +21676,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20848,7 +21697,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20869,7 +21718,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20890,7 +21739,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20911,7 +21760,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20933,7 +21782,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20954,7 +21803,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -20977,7 +21826,7 @@
         "all evidence comes from one evaluator (Google \u2014 developer-reported comparison)"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21000,7 +21849,7 @@
         "frontiercode/1.1/audit is 'deprecated', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21021,7 +21870,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21042,7 +21891,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21063,7 +21912,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21085,7 +21934,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21106,7 +21955,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21127,7 +21976,7 @@
         "the direction rests on a single supporting observation"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21149,7 +21998,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21171,7 +22020,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21192,7 +22041,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21214,7 +22063,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21224,7 +22073,7 @@
       "capability": "software_terminal_ops",
       "direction": "adequate",
       "scope": "general",
-      "reasoning": "Measurements place gemini-4-carbon as adequate on software_terminal_ops: terminal-bench/4.1/aa measured 64.5 (percent), percentile 0.68 among the tracked models with that instrument; terminal-bench/4.1/aa measured 64.5 (percent), percentile 0.68 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place gemini-4-carbon as adequate on software_terminal_ops: terminal-bench/4.1/aa measured 64.5 (percent), percentile 0.62 among the tracked models with that instrument; terminal-bench/4.1/aa measured 64.5 (percent), percentile 0.62 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.1-aa-gemini-4-carbon-2026-12-05",
         "terminal-bench-4.1-aa-gemini-4-carbon-2026-12-06"
@@ -21235,7 +22084,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21256,7 +22105,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21278,7 +22127,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21300,7 +22149,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21321,7 +22170,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21343,7 +22192,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21365,7 +22214,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21387,7 +22236,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21408,7 +22257,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21416,19 +22265,19 @@
       "claim_id": "gemini-4-neon-software-repo-repair",
       "model_id": "gemini-4-neon",
       "capability": "software_repo_repair",
-      "direction": "strong",
+      "direction": "adequate",
       "scope": "general",
-      "reasoning": "Measurements place gemini-4-neon as strong on software_repo_repair: frontiercode/2.0/aa measured 46.2 (percent), percentile 0.75 among the tracked models with that instrument; frontiercode/2.0/cognition measured 46.2 (percent), percentile 0.72 among the tracked models with that instrument; frontiercode/2.0/cognition measured 46.2 (percent), percentile 0.72 among the tracked models with that instrument. The conclusion rests on 2 instruments and 2 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place gemini-4-neon as adequate on software_repo_repair: frontiercode/2.0/cognition measured 46.2 (percent), percentile 0.72 among the tracked models with that instrument; frontiercode/2.0/cognition measured 46.2 (percent), percentile 0.72 among the tracked models with that instrument; frontiercode/2.0/aa measured 46.2 (percent), percentile 0.38 among the tracked models with that instrument. The conclusion rests on 2 instruments and 2 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
-        "frontiercode-2.0-aa-gemini-4-neon-2026-11-18",
         "frontiercode-2.0-cognition-gemini-4-neon-2026-12-05",
-        "frontiercode-2.0-cognition-gemini-4-neon-2026-12-06"
+        "frontiercode-2.0-cognition-gemini-4-neon-2026-12-06",
+        "frontiercode-2.0-aa-gemini-4-neon-2026-11-18"
       ],
       "contradicting_observation_ids": [],
       "confidence": "high",
       "limitations": [],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21436,23 +22285,22 @@
       "claim_id": "gemini-4-neon-software-terminal-ops",
       "model_id": "gemini-4-neon",
       "capability": "software_terminal_ops",
-      "direction": "conflicting",
+      "direction": "weak",
       "scope": "general",
-      "reasoning": "Evidence conflicts across instruments: terminal-bench/4.1/aa measured 65.2 (percent), percentile 0.76 among the tracked models with that instrument; terminal-bench/4.0/aa measured 61.6 (percent), percentile 0.42 among the tracked models with that instrument; terminal-bench/4.1/aa measured 61.2 (percent), percentile 0.26 among the tracked models with that instrument; terminal-bench/4.1/aa measured 61.2 (percent), percentile 0.26 among the tracked models with that instrument. The conclusion rests on 2 instruments and 4 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place gemini-4-neon as weak on software_terminal_ops: terminal-bench/4.1/aa measured 65.2 (percent), percentile 0.69 among the tracked models with that instrument; terminal-bench/4.0/aa measured 61.6 (percent), percentile 0.42 among the tracked models with that instrument; terminal-bench/4.1/aa measured 61.2 (percent), percentile 0.24 among the tracked models with that instrument; terminal-bench/4.1/aa measured 61.2 (percent), percentile 0.24 among the tracked models with that instrument. The conclusion rests on 2 instruments and 4 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
-        "terminal-bench-4.1-aa-gemini-4-neon-2026-11-18"
-      ],
-      "contradicting_observation_ids": [
         "terminal-bench-4.1-aa-gemini-4-neon-2026-12-05",
         "terminal-bench-4.1-aa-gemini-4-neon-2026-12-06"
       ],
-      "confidence": "medium",
+      "contradicting_observation_ids": [
+        "terminal-bench-4.1-aa-gemini-4-neon-2026-11-18"
+      ],
+      "confidence": "high",
       "limitations": [
-        "terminal-bench/4.0/aa is 'deprecated', so it cannot carry a capability claim",
-        "the direction rests on a single supporting observation"
+        "terminal-bench/4.0/aa is 'deprecated', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21474,7 +22322,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21496,7 +22344,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21517,7 +22365,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21538,7 +22386,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21559,7 +22407,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21580,7 +22428,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21602,7 +22450,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21624,7 +22472,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21646,7 +22494,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21667,7 +22515,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21688,7 +22536,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21712,7 +22560,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21734,7 +22582,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21755,7 +22603,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21777,7 +22625,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21798,7 +22646,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21819,7 +22667,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21840,7 +22688,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21862,7 +22710,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21885,7 +22733,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21907,7 +22755,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21928,7 +22776,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21950,7 +22798,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21960,7 +22808,7 @@
       "capability": "software_terminal_ops",
       "direction": "weak",
       "scope": "general",
-      "reasoning": "Measurements place gpt-6.1-sol as weak on software_terminal_ops: terminal-bench/4.1/aa measured 60.9 (percent), percentile 0.16 among the tracked models with that instrument; terminal-bench/4.1/aa measured 60.9 (percent), percentile 0.16 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place gpt-6.1-sol as weak on software_terminal_ops: terminal-bench/4.1/aa measured 60.9 (percent), percentile 0.14 among the tracked models with that instrument; terminal-bench/4.1/aa measured 60.9 (percent), percentile 0.14 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.1-aa-gpt-6.1-sol-2026-12-05",
         "terminal-bench-4.1-aa-gpt-6.1-sol-2026-12-06"
@@ -21971,7 +22819,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -21992,7 +22840,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22013,7 +22861,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22036,7 +22884,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22058,7 +22906,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22080,7 +22928,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22101,7 +22949,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22123,7 +22971,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22133,7 +22981,7 @@
       "capability": "software_terminal_ops",
       "direction": "adequate",
       "scope": "general",
-      "reasoning": "Measurements place gpt-6.2-astra as adequate on software_terminal_ops: terminal-bench/4.0/aa measured 63.1 (percent), percentile 0.58 among the tracked models with that instrument; terminal-bench/4.1/aa measured 62.1 (percent), percentile 0.47 among the tracked models with that instrument; terminal-bench/4.1/aa measured 62.1 (percent), percentile 0.47 among the tracked models with that instrument. The conclusion rests on 2 instruments and 3 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place gpt-6.2-astra as adequate on software_terminal_ops: terminal-bench/4.0/aa measured 63.1 (percent), percentile 0.58 among the tracked models with that instrument; terminal-bench/4.1/aa measured 62.1 (percent), percentile 0.43 among the tracked models with that instrument; terminal-bench/4.1/aa measured 62.1 (percent), percentile 0.43 among the tracked models with that instrument. The conclusion rests on 2 instruments and 3 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.0-aa-gpt-6.2-astra-2026-12-03",
         "terminal-bench-4.1-aa-gpt-6.2-astra-2026-12-05",
@@ -22145,7 +22993,7 @@
         "terminal-bench/4.0/aa is 'deprecated', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22166,7 +23014,7 @@
         "frontiermath/v2.tiers1-3/epoch is 'unknown', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22188,7 +23036,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22209,7 +23057,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22231,7 +23079,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22241,7 +23089,7 @@
       "capability": "software_terminal_ops",
       "direction": "weak",
       "scope": "general",
-      "reasoning": "Measurements place gpt-6.2-sol as weak on software_terminal_ops: terminal-bench/4.1/aa measured 61.5 (percent), percentile 0.37 among the tracked models with that instrument; terminal-bench/4.1/aa measured 61.5 (percent), percentile 0.37 among the tracked models with that instrument; terminal-bench/4.0/aa measured 60.6 (percent), percentile 0.08 among the tracked models with that instrument. The conclusion rests on 2 instruments and 3 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place gpt-6.2-sol as weak on software_terminal_ops: terminal-bench/4.1/aa measured 61.5 (percent), percentile 0.33 among the tracked models with that instrument; terminal-bench/4.1/aa measured 61.5 (percent), percentile 0.33 among the tracked models with that instrument; terminal-bench/4.0/aa measured 60.6 (percent), percentile 0.08 among the tracked models with that instrument. The conclusion rests on 2 instruments and 3 evaluators, giving high confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "terminal-bench-4.1-aa-gpt-6.2-sol-2026-12-05",
         "terminal-bench-4.1-aa-gpt-6.2-sol-2026-12-06",
@@ -22253,7 +23101,70 @@
         "terminal-bench/4.0/aa is 'deprecated', so it cannot carry a capability claim"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "claim_id": "gpt-6.3-astra-knowledge-parametric",
+      "model_id": "gpt-6.3-astra",
+      "capability": "knowledge_parametric",
+      "direction": "adequate",
+      "scope": "general",
+      "reasoning": "Measurements place gpt-6.3-astra as adequate on knowledge_parametric: aa-omniscience/v1.1/aa measured 33.66 (percent), percentile 0.50 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "supporting_observation_ids": [
+        "aa-omniscience-v1.1-aa-gpt-6.3-astra-2026-12-14"
+      ],
+      "contradicting_observation_ids": [],
+      "confidence": "low",
+      "limitations": [
+        "all evidence comes from one evaluator (Artificial Analysis)",
+        "single instrument; construct coverage is not verified"
+      ],
+      "stage": "initial_assessment",
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "claim_id": "gpt-6.3-astra-software-repo-repair",
+      "model_id": "gpt-6.3-astra",
+      "capability": "software_repo_repair",
+      "direction": "strong",
+      "scope": "general",
+      "reasoning": "Measurements place gpt-6.3-astra as strong on software_repo_repair: frontiercode/2.0/aa measured 48.4 (percent), percentile 0.88 among the tracked models with that instrument; frontiercode/2.0/aa measured 48.1 (percent), percentile 0.62 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "supporting_observation_ids": [
+        "frontiercode-2.0-aa-gpt-6.3-astra-2026-12-11",
+        "frontiercode-2.0-aa-gpt-6.3-astra-2026-12-14"
+      ],
+      "contradicting_observation_ids": [],
+      "confidence": "medium",
+      "limitations": [
+        "single instrument; construct coverage is not verified"
+      ],
+      "stage": "initial_assessment",
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "claim_id": "gpt-6.3-astra-software-terminal-ops",
+      "model_id": "gpt-6.3-astra",
+      "capability": "software_terminal_ops",
+      "direction": "strong",
+      "scope": "general",
+      "reasoning": "Measurements place gpt-6.3-astra as strong on software_terminal_ops: terminal-bench/4.1/aa measured 79 (percent), percentile 0.98 among the tracked models with that instrument; terminal-bench/4.1/aa measured 67.3 (percent), percentile 0.93 among the tracked models with that instrument. The conclusion rests on 1 instrument and 2 evaluators, giving medium confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "supporting_observation_ids": [
+        "terminal-bench-4.1-aa-gpt-6.3-astra-2026-12-14",
+        "terminal-bench-4.1-aa-gpt-6.3-astra-2026-12-11"
+      ],
+      "contradicting_observation_ids": [],
+      "confidence": "medium",
+      "limitations": [
+        "single instrument; construct coverage is not verified"
+      ],
+      "stage": "initial_assessment",
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22275,7 +23186,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22296,7 +23207,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22317,7 +23228,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22338,7 +23249,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22359,7 +23270,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22380,7 +23291,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22401,7 +23312,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22423,7 +23334,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22444,7 +23355,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22465,7 +23376,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22475,7 +23386,7 @@
       "capability": "agentic_computer_use",
       "direction": "weak",
       "scope": "general",
-      "reasoning": "Measurements place minimax-m3 as weak on agentic_computer_use: osworld-2.1/2.1/audit measured 4.6 (binary accuracy percent 0-100), percentile 0.25 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "reasoning": "Measurements place minimax-m3 as weak on agentic_computer_use: osworld-2.1/2.1/audit measured 4.6 (binary accuracy percent 0-100), percentile 0.17 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
       "supporting_observation_ids": [
         "osworld-2.1-2.1-audit-minimax-m3-2026-12-01"
       ],
@@ -22486,7 +23397,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22507,7 +23418,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22528,7 +23439,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22549,7 +23460,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22570,7 +23481,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22591,7 +23502,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22612,7 +23523,28 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "schema_version": 1,
+      "reviewed_by": null,
+      "claim_id": "muse-ember-1.1-agentic-computer-use",
+      "model_id": "muse-ember-1.1",
+      "capability": "agentic_computer_use",
+      "direction": "adequate",
+      "scope": "general",
+      "reasoning": "Measurements place muse-ember-1.1 as adequate on agentic_computer_use: osworld-2.1/2.1/audit measured 39.1 (percent), percentile 0.50 among the tracked models with that instrument. The conclusion rests on 1 instrument and 1 evaluator, giving low confidence. Scores are percentiles within each instrument and are not comparable across instruments.",
+      "supporting_observation_ids": [
+        "osworld-2.1-2.1-audit-muse-ember-1.1-2026-12-08"
+      ],
+      "contradicting_observation_ids": [],
+      "confidence": "low",
+      "limitations": [
+        "all evidence comes from one evaluator (Meta evaluation suite, self-reported)",
+        "single instrument; construct coverage is not verified"
+      ],
+      "stage": "release_dossier",
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22633,7 +23565,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22655,7 +23587,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22676,7 +23608,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22698,7 +23630,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22719,7 +23651,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22740,7 +23672,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22761,7 +23693,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22782,7 +23714,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22803,7 +23735,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22825,7 +23757,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22847,7 +23779,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22868,7 +23800,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22889,7 +23821,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22911,7 +23843,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "release_dossier",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22932,7 +23864,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     },
     {
       "schema_version": 1,
@@ -22953,7 +23885,7 @@
         "single instrument; construct coverage is not verified"
       ],
       "stage": "initial_assessment",
-      "last_reviewed": "2026-12-06"
+      "last_reviewed": "2026-12-14"
     }
   ],
   "coverage": {
@@ -22968,27 +23900,27 @@
       "safety_jailbreak_resistance",
       "efficiency_operational"
     ],
-    "models_total": 101,
+    "models_total": 109,
     "models_by_identity_status": {
       "provider_claimed": 33,
-      "verified": 58,
-      "unverified": 10
+      "verified": 62,
+      "unverified": 14
     },
     "models_by_stage": {
-      "with_observation": 52,
-      "with_claim": 52,
-      "no_evidence": 49
+      "with_observation": 54,
+      "with_claim": 54,
+      "no_evidence": 55
     },
     "claims_by_direction": {
-      "weak": 54,
-      "conflicting": 4,
-      "strong": 34,
-      "adequate": 37
+      "weak": 55,
+      "conflicting": 3,
+      "strong": 35,
+      "adequate": 40
     },
     "claims_by_confidence": {
-      "low": 106,
-      "medium": 10,
-      "high": 13
+      "low": 108,
+      "medium": 11,
+      "high": 14
     },
     "instruments_total": 51,
     "instruments_by_status": {
@@ -22998,12 +23930,12 @@
       "saturated": 4,
       "integrity_compromised": 3
     },
-    "deployments_total": 299,
+    "deployments_total": 310,
     "catalog_differences": {
-      "semantic_difference": 76,
-      "coverage_gap": 103,
-      "model_level_conflict": 5,
-      "deployment_field_conflict": 2
+      "semantic_difference": 80,
+      "coverage_gap": 101,
+      "deployment_field_conflict": 4,
+      "model_level_conflict": 4
     }
   },
   "open_questions": [
@@ -23103,12 +24035,16 @@
       "kind": "identity_unverified",
       "models": [
         "deepseek-v4-pro-0813",
+        "deepseek-v4.1-flash-1214",
         "deepseek-v4.1-flash",
+        "gemini-nano-banana-3",
         "glm-5.3-flashx-legal",
         "glm-5.3-flashx",
         "gpt-6-astra-fast",
+        "gpt-6-luna-healthcare",
         "kimi-k2.7-code-highspeed",
         "kimi-k2.7-code",
+        "mistral-large-latest",
         "nemotron-3.5-super-120b-a12b",
         "qwen3.8-max-preview",
         "qwen3.8-max-prime"

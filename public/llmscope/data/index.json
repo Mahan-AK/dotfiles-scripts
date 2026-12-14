@@ -165,6 +165,17 @@
   "url": "models/deepseek-v4.1-flash-1017.html"
  },
  {
+  "id": "deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "developer": "deepseek",
+  "family": "deepseek-flash",
+  "status": "current",
+  "price": null,
+  "context": null,
+  "evidence": "no measurement",
+  "url": "models/deepseek-v4.1-flash-1214.html"
+ },
+ {
   "id": "ergo-1.0",
   "name": "Amazon Ergo",
   "developer": "amazon",
@@ -330,11 +341,22 @@
   "url": "models/gemini-nano-banana-2.1.html"
  },
  {
+  "id": "gemini-nano-banana-3",
+  "name": "Nano Banana 3",
+  "developer": "google",
+  "family": "nano-banana",
+  "status": "current",
+  "price": "$7.50",
+  "context": "131k",
+  "evidence": "no measurement",
+  "url": "models/gemini-nano-banana-3.html"
+ },
+ {
   "id": "gemini-omni-1.1-flash",
   "name": "Gemini Omni 1.1 Flash",
   "developer": "google",
   "family": "gemini-omni-flash",
-  "status": "current",
+  "status": "retired",
   "price": "$9.00",
   "context": "131k",
   "evidence": "no measurement",
@@ -528,6 +550,17 @@
   "url": "models/gpt-6-luna.html"
  },
  {
+  "id": "gpt-6-luna-healthcare",
+  "name": "GPT 6 Luna Healthcare",
+  "developer": "openai",
+  "family": "gpt-luna",
+  "status": "current",
+  "price": "$0.50",
+  "context": "1050k",
+  "evidence": "no measurement",
+  "url": "models/gpt-6-luna-healthcare.html"
+ },
+ {
   "id": "gpt-6-sol",
   "name": "GPT-6 Sol",
   "developer": "openai",
@@ -572,6 +605,17 @@
   "url": "models/gpt-6.1-terra.html"
  },
  {
+  "id": "gpt-6.1-terra-healthcare",
+  "name": "GPT 6.1 Terra Healthcare",
+  "developer": "openai",
+  "family": "gpt-terra",
+  "status": "current",
+  "price": "$5.00",
+  "context": "1050k",
+  "evidence": "no measurement",
+  "url": "models/gpt-6.1-terra-healthcare.html"
+ },
+ {
   "id": "gpt-6.2-astra",
   "name": "GPT-6.2 Astra",
   "developer": "openai",
@@ -614,6 +658,28 @@
   "context": "1050k",
   "evidence": "no measurement",
   "url": "models/gpt-6.2-sol-healthcare.html"
+ },
+ {
+  "id": "gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "developer": "openai",
+  "family": "gpt-astra",
+  "status": "current",
+  "price": "$40.00",
+  "context": "1050k",
+  "evidence": "adequate knowledge parametric (low); strong software repo repair (medium)",
+  "url": "models/gpt-6.3-astra.html"
+ },
+ {
+  "id": "gpt-6.3-astra-healthcare",
+  "name": "GPT 6.3 Astra Healthcare",
+  "developer": "openai",
+  "family": "gpt-astra",
+  "status": "current",
+  "price": "$40.00",
+  "context": "1050k",
+  "evidence": "no measurement",
+  "url": "models/gpt-6.3-astra-healthcare.html"
  },
  {
   "id": "gpt-live-1",
@@ -825,6 +891,17 @@
   "url": "models/mistral-large-4.html"
  },
  {
+  "id": "mistral-large-latest",
+  "name": "Mistral Large Latest",
+  "developer": "mistral",
+  "family": "mistral-large",
+  "status": "current",
+  "price": null,
+  "context": null,
+  "evidence": "no measurement",
+  "url": "models/mistral-large-latest.html"
+ },
+ {
   "id": "muse-ember-1.0",
   "name": "Muse Ember 1.0",
   "developer": "meta",
@@ -834,6 +911,17 @@
   "context": "1048k",
   "evidence": "no measurement",
   "url": "models/muse-ember-1.0.html"
+ },
+ {
+  "id": "muse-ember-1.1",
+  "name": "Muse Ember 1.1",
+  "developer": "meta",
+  "family": "muse-ember",
+  "status": "current",
+  "price": "$0.35",
+  "context": "1048k",
+  "evidence": "adequate agentic computer use (low)",
+  "url": "models/muse-ember-1.1.html"
  },
  {
   "id": "muse-glimmer-30b",
