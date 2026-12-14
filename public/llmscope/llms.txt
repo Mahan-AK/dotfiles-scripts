@@ -2,7 +2,7 @@
 
 > A provenance-preserving knowledge base of the current LLM landscape: model identity, deployments, instruments, observations and scoped capability claims, published as a readable landscape and a machine-readable release.
 
-Release 2026-W49 as of 2026-12-06. 109 models, 51 instruments, 185 observations, 133 capability claims.
+Release 2026-W51 as of 2026-12-14. 109 models, 51 instruments, 185 observations, 133 capability claims.
 
 ## Machine-readable
 - https://get.mahanak.dev/llmscope/data/model_landscape.json — the full release (schema v1)
